@@ -1,8 +1,8 @@
 {
-  "code": 87,
-  "name": "1.87",
-  "notes": "Tampilan kasir Resto (warna bisa dipilih), foto menu rapi, foto menu lintas perangkat.",
-  "apk": "twinspos.apk",
-  "exe": "https://drive.google.com/uc?export=download&id=1IOnTuspajwxLEp_PaZjQ7mJgyj8FZqHD",
-  "exeName": "Windows 10/11 · versi 1.0"
+ "code": 100,
+ "name": "1.100",
+ "notes": "Order Tersimpan tersinkron antar perangkat dan kasir, void per item dengan pilihan otoritas dan cetak struk void/BATAL ke dapur, kategori meja dan denah meja per outlet, laporan void di Backoffice, perbaikan Stok Opname multi gudang.",
+ "apk": "twinspos.apk",
+ "exe": "TWINS_POS_Setup_1_0_0_3.exe",
+ "exeName": "1.0.0.3"
 }
